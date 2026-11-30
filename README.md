@@ -4,4 +4,4 @@
 
 Building scalable, high-quality web applications. Passionate about clean architecture, robust testing, and continuous growth.
 
-Currently learning: Rust | Mainly active on GitLab
+Currently learning: Rust,Cobol,Java | Mainly active on GitLab
